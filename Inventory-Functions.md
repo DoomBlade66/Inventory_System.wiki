@@ -1,5 +1,10 @@
-### inventorySearch(_id)
+## inventorySearch(_id)
 
+### Overview
+
+inventorySearch(_id) will look through the inventory array, and see if there is a value equivalent to the _id parameter. If there is, it will return the index it was found, and if it can't find an index with the _id, it will return -1.
+
+### Code
 ```c
 
 function inventorySearch(_id){
@@ -12,43 +17,58 @@ function inventorySearch(_id){
 }
 ```
 
-### inventoryAdd(_id)
+## inventoryAdd(_id)
 
+### Overview
+
+inventoryAdd(_id) will first look for an inventory array index with no items(-1) and if it finds it, it will replace that index's value with _id and return true. If it can't find an empty slot, it will simply return false.
+
+### Code
 ```c
 
 function inventoryAdd(_id){
-	var _slot = inventorySearch(-1);
+	var _index = inventorySearch(-1);
 	
-	if _slot != -1{
-		global.INVENTORY[_slot] = _id;
+	if _index != -1{
+		global.INVENTORY[_index] = _id;
 		return;
 	}
 	return;
 }
 ```
 
-### inventoryRemove(_slot)
+## inventoryRemove(_index)
 
+### Overview
+
+inventoryRemove(_index) will simply replace the index's value with -1(no item).
+
+### Code
 ```c
 
-function inventoryRemove(_slot){
+function inventoryRemove(_index){
 	
-	global.INVENTORY[_slot] = -1;
+	global.INVENTORY[_index] = -1;
 }
 ```
 
-### inventoryRemoveType(_id,_amt)
+## inventoryRemoveType(_id,_amt)
 
+### Overview
+
+inventoryRemoveType(_id,_amt) will loop through the inventory array and remove (_amt)# of the _id from it.
+
+
+### Code
 ```c
 
 function inventoryRemoveType(_id,_amt){
 	
-	var _slot = inventorySearch(_id);
-	
 	for (var i = 0;i<_amt;i++){
+		var _index = inventorySearch(_id)
 		
-		if _slot != -1{
-			global.INVENTORY[_slot] = -1;
+		if _index != -1{
+			global.INVENTORY[_index] = -1;
 		}
 	}
 }
