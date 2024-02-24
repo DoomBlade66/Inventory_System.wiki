@@ -10,7 +10,7 @@ global.INVENTORY = array_create(INVENTORY_SIZE,-1);
 ```
 That would be the same as:
 ```c
-global.INVENTORY = [-1,-1,-1,-1,-1,-1,-1,-1,-1]
+global.INVENTORY = [-1,-1,-1,-1,-1,-1,-1,-1,-1];
 ```
 
 ### Items
@@ -19,11 +19,20 @@ Using an enum, we can create a list of integers that hold the 'id' of an item.
 
 ```c
 
-//Items correspond with image_index of o_item_pickup
+//each item is given a value sequentially
 enum items{
 	ball,
 	paper,
-}
+};
+//If you're planning on making it much more expansive, you should probably manually assign the id's like so:
+
+enum items{
+	ball = 0,
+	paper = 1,
+};
+
+//this will make searching for items in your code easier, as well as allow you to see which item has which id.
+
 ```
 this is similar to saying:
 
