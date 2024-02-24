@@ -33,4 +33,6 @@ paper = 1;
 ```
 **NOTE:** enums and macros can not be edited after they are first created at runtime. for documentation, look [here](https://manual.gamemaker.io/monthly/en/#t=GameMaker_Language%2FGML_Overview%2FVariables%2FConstants.htm&rhsearch=enums&rhhlterm=enums)
 
+Also, for documentation on global variables, look [here](https://manual.gamemaker.io/monthly/en/#t=GameMaker_Language%2FGML_Overview%2FVariables%2FGlobal_Variables.htm&rhsearch=global&rhhlterm=global)
+
 
