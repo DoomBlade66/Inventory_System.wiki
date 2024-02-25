@@ -73,3 +73,26 @@ function inventoryRemoveType(_id,_amt){
 	}
 }
 ```
+
+## inventoryDraw(x_pos,y_pos)
+
+## Overview
+
+inventoryDraw(x_pos,y_pos) will draw the items of the inventory on the screen based on four things: the x_pos parameter, y_pos parameter, global.SLOTSIZE, and the amount of slots in global.INVENTORY.
+
+## Code
+
+```c
+
+function inventoryDraw(x_pos,y_pos){
+		for (var i = 0;i < INVENTORY_SIZE;i++){
+		
+		var xx = (i * global.SLOTSIZE)+x_pos;
+		var yy = y_pos;
+		
+		if global.INVENTORY[i] != -1{
+			draw_sprite(s_items,global.INVENTORY[i],xx,yy);
+		}
+	}
+}
+```
