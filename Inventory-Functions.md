@@ -74,13 +74,13 @@ function inventoryRemoveType(_id,_amt){
 }
 ```
 
-## inventoryDraw(x_pos,y_pos)
+### inventoryDraw(x_pos,y_pos)
 
 ## Overview
 
 inventoryDraw(x_pos,y_pos) will draw the items of the inventory on the screen based on four things: the x_pos parameter, y_pos parameter, [global.SLOTSIZE](https://github.com/DoomBlade66/Inventory_System/wiki/Inventory-Variables), and the amount of slots in [global.INVENTORY](https://github.com/DoomBlade66/Inventory_System/wiki/Inventory-Variables).
 
-## Code
+### Code
 
 ```c
 
