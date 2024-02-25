@@ -24,11 +24,11 @@ enum items{
 	ball,
 	paper,
 };
-'''
+```
 
 If you're planning on making it much more expansive, you should probably manually assign the id's like so:
 
-'''c
+```c
 enum items{
 	ball = 0,
 	paper = 1,
